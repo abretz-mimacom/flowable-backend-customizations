@@ -1,6 +1,6 @@
-package com.flowable.platform.customizations.controller;
+package com.flowable.services.customizations.controller;
 
-import com.flowable.platform.customizations.properties.BackendCustomizationProperties;
+import com.flowable.services.customizations.properties.BackendCustomizationProperties;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.boot.web.client.RestTemplateBuilder;

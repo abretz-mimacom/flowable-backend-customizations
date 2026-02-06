@@ -1,4 +1,4 @@
-package com.flowable.platform.customizations.properties;
+package com.flowable.services.customizations.properties;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 

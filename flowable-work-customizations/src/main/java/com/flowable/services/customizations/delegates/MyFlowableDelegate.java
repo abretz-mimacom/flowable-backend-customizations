@@ -1,4 +1,4 @@
-package com.flowable.platform.customizations.delegates;
+package com.flowable.services.customizations.delegates;
 
 import org.flowable.engine.delegate.DelegateExecution;
 import org.flowable.engine.delegate.JavaDelegate;

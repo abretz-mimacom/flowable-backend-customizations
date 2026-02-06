@@ -1,8 +1,8 @@
-package com.flowable.platform.customizations;
+package com.flowable.services.customizations;
 
 import com.flowable.autoconfigure.platform.PlatformAutoConfiguration;
-import com.flowable.platform.customizations.delegates.MyFlowableDelegate;
-import com.flowable.platform.customizations.properties.BackendCustomizationProperties;
+import com.flowable.services.customizations.delegates.MyFlowableDelegate;
+import com.flowable.services.customizations.properties.BackendCustomizationProperties;
 import org.flowable.engine.delegate.JavaDelegate;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
