@@ -11,11 +11,11 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 
-	<groupId>com.archinsurance.ss.sbmorchestration</groupId>
-	<artifactId>sbm-orchestration-parent</artifactId>
+	<groupId>com.flowable.services</groupId>
+	<artifactId>flowable-platofrm-template-parent</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>pom</packaging>
-	<name>Sbm Orchestration Parent</name>
+	<name>Flowable Multi-Tenant Template</name>
 
 	<properties>
 		<!-- Match this to your Flowable runtime version -->
@@ -25,8 +25,8 @@
 	</properties>
 
 	<modules>
-		<module>flowable-sbm-orch</module>
-		<module>flowable-sbm-orch-app</module>
+		<module>flowable-work-customizations</module>
+		<module>flowable-work-customizations-app</module>
 	</modules>
 
 	<build>
